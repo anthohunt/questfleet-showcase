@@ -2,7 +2,7 @@
 
 - Branche : https://github.com/anthohunt/questfleet-showcase/tree/revue-0212 (rien n'est fusionné dans `main`)
 - Comparaison avec main : https://github.com/anthohunt/questfleet-showcase/compare/main...revue-0212
-- Run CI vert : https://github.com/anthohunt/questfleet-showcase/actions/runs/46907826587 (12 tests, workflow `.github/workflows/checks.yml`)
+- Run CI vert : https://github.com/anthohunt/questfleet-showcase/actions/runs/46908040064 (12 tests, workflow `.github/workflows/checks.yml`)
 - Audit complet (31 critiques) : `docs/audit-0212.md`
 
 ## Ce qui a été fait sur `revue-0212`
